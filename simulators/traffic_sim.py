@@ -9,6 +9,7 @@ import random
 from datetime import datetime
 import sys
 import os
+import math
 
 # Add project root to path so 'database' package is importable
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
@@ -114,12 +115,26 @@ def save_to_database(host_id, device_type, vitals):
         print(f"[{host_id}] DB Error: {e}")
 
 
+def simulator_interval(host_id):
+    """Override sparse-device cycle timing only when explicitly configured."""
+    interval = get_interval(host_id)
+    override = os.environ.get('BURST_INTERVAL_OVERRIDE')
+    if override is not None and host_id in ('h4', 'h5', 'h6', 'h7', 'h9'):
+        try:
+            interval = float(override)
+        except ValueError:
+            raise ValueError('BURST_INTERVAL_OVERRIDE must be a positive finite number')
+        if not math.isfinite(interval) or interval <= 0:
+            raise ValueError('BURST_INTERVAL_OVERRIDE must be a positive finite number')
+    return interval
+
+
 def run_simulator(host_id):
     if host_id not in CLINICAL_RANGES:
         raise ValueError(f"Unknown host_id '{host_id}' — must be h1-h9")
 
     device_type = CLINICAL_RANGES[host_id]['device_type']
-    interval = get_interval(host_id)
+    interval = simulator_interval(host_id)
     targets = get_all_targets(host_id)
 
     # h4, h5, h6, h7, h9 use per-cycle jitter; others use fixed count

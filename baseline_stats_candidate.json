@@ -1,0 +1,128 @@
+{
+  "h1": {
+    "packet_delta": {
+      "packets_per_second_mean": 0.9858586494767825,
+      "packets_per_second_sd": 0.14175484778081032
+    },
+    "dst_ips": {
+      "mean": 0.983739837398374,
+      "sd": 0.12673223177143758
+    },
+    "dst_ports": {
+      "mean": 0.983739837398374,
+      "sd": 0.12673223177143758
+    }
+  },
+  "h2": {
+    "packet_delta": {
+      "packets_per_second_mean": 1.9715303239324635,
+      "packets_per_second_sd": 0.3354160506350669
+    },
+    "dst_ips": {
+      "mean": 1.9593495934959348,
+      "sd": 0.28279577931035754
+    },
+    "dst_ports": {
+      "mean": 0.9796747967479674,
+      "sd": 0.14139788965517877
+    }
+  },
+  "h3": {
+    "packet_delta": {
+      "packets_per_second_mean": 0.19877296711938008,
+      "packets_per_second_sd": 0.39937610747902236
+    },
+    "dst_ips": {
+      "mean": 0.1991869918699187,
+      "sd": 0.4002032004195072
+    },
+    "dst_ports": {
+      "mean": 0.1991869918699187,
+      "sd": 0.4002032004195072
+    }
+  },
+  "h4": {
+    "packet_delta": {
+      "packets_per_second_mean": 146.0091952511224,
+      "packets_per_second_sd": 17.98063308000336
+    },
+    "dst_ips": {
+      "mean": 3.08,
+      "sd": 0.27404751561786966
+    },
+    "dst_ports": {
+      "mean": 1.18,
+      "sd": 0.38808793449160356
+    }
+  },
+  "h5": {
+    "packet_delta": {
+      "packets_per_second_mean": 96.50797558359567,
+      "packets_per_second_sd": 11.991532828960365
+    },
+    "dst_ips": {
+      "mean": 2.04,
+      "sd": 0.282842712474619
+    },
+    "dst_ports": {
+      "mean": 1.16,
+      "sd": 0.3703280399090206
+    }
+  },
+  "h6": {
+    "packet_delta": {
+      "packets_per_second_mean": 101.73055002887514,
+      "packets_per_second_sd": 6.524295849890949
+    },
+    "dst_ips": {
+      "mean": 2.0816326530612246,
+      "sd": 0.2766416675862441
+    },
+    "dst_ports": {
+      "mean": 1.1020408163265305,
+      "sd": 0.3058388709205983
+    }
+  },
+  "h7": {
+    "packet_delta": {
+      "packets_per_second_mean": 98.36559838329984,
+      "packets_per_second_sd": 12.013482962645122
+    },
+    "dst_ips": {
+      "mean": 2.08,
+      "sd": 0.34046786536608525
+    },
+    "dst_ports": {
+      "mean": 1.08,
+      "sd": 0.27404751561786966
+    }
+  },
+  "h8": {
+    "packet_delta": {
+      "packets_per_second_mean": 0.989527709680601,
+      "packets_per_second_sd": 0.17626912184032426
+    },
+    "dst_ips": {
+      "mean": 0.9796747967479674,
+      "sd": 0.14139788965517877
+    },
+    "dst_ports": {
+      "mean": 0.9796747967479674,
+      "sd": 0.14139788965517877
+    }
+  },
+  "h9": {
+    "packet_delta": {
+      "packets_per_second_mean": 193.5193201752613,
+      "packets_per_second_sd": 24.899976737074084
+    },
+    "dst_ips": {
+      "mean": 4,
+      "sd": 0.0
+    },
+    "dst_ports": {
+      "mean": 1.12,
+      "sd": 0.32826072265931594
+    }
+  }
+}

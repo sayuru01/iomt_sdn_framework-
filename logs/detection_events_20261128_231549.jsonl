@@ -1,0 +1,2 @@
+{"source_ip": "10.0.0.7", "host_id": "h7", "target_ips": ["10.0.0.6", "10.0.0.9"], "source_class": "internal_known", "reason": "PORT_SCAN", "timestamp": 1795888874.9588027, "switch_dpid": 3, "ingress_port": 1, "observed_feature": "dst_ports", "observed_value": 2, "threshold": 1.0}
+{"source_ip": "10.0.0.6", "host_id": "h6", "target_ips": ["10.0.0.4", "10.0.0.7"], "source_class": "internal_known", "reason": "PORT_SCAN", "timestamp": 1795888874.9600084, "switch_dpid": 2, "ingress_port": 3, "observed_feature": "dst_ports", "observed_value": 2, "threshold": 1.0}

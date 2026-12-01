@@ -89,6 +89,11 @@ def start_listeners(net):
         h.cmd(f'MININET_HOST={hname} python3 {LISTENER_SCRIPT} > '
               f'/tmp/listener_{hname}.log 2>&1 &')
 
+    for h in ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'h7', 'h8', 'h9']:
+        host = net.get(h)
+        host.cmd(f'python3 simulators/traffic_sim.py --host={h} '
+                 f'> /tmp/{h}.log 2>&1 &')
+
     # Give listeners a moment to bind before we confirm
     time.sleep(0.5)
     _confirm_listeners(net)

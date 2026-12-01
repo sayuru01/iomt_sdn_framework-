@@ -1,0 +1,1 @@
+{"source_ip": "10.0.0.7", "host_id": "h7", "target_ips": ["10.0.0.5", "10.0.0.6", "10.0.0.9"], "source_class": "internal_known", "reason": "LATERAL_MOVEMENT", "timestamp": 1795887186.4095364, "switch_dpid": 3, "ingress_port": 1, "observed_feature": "dst_ips", "observed_value": 3, "threshold": 2.0}
